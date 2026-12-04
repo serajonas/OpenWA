@@ -342,4 +342,5 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=30s --retries=3 \
 # a Kubernetes runAsUser) is supported: the entrypoint skips the chown and the
 # drop, and needs /app/data to be writable by that uid.
 ENTRYPOINT ["dumb-init", "--", "/usr/local/bin/docker-entrypoint.sh"]
+USER 997:997
 CMD ["node", "dist/main"]
